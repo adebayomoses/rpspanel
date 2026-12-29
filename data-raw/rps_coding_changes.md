@@ -91,7 +91,7 @@ corrected and two were kept.
 | State | Outcome | Reason |
 |---|---|---|
 | VA | **corrected** | Va. Code 56-585.5(C) applies the percentages to sales net of in-state nuclear generation, but `coverage_share` is a share of all sales. The targets are now LBNL's sales-weighted average for Dominion and APCo, as a share of their total sales: 8.95% in 2021 (was 14%), 29.9% in 2030 (was 41%) and 82.93% in 2050 (was 100% in 2045). Breakpoints reproduce LBNL's annual values within 0.17 points. Years after the data vintage are projections. |
-| DE | **2008-2009 corrected** | The original Schedule I (SB 74 of 2005) sets 1.5% for 2008 and 2% for 2009; the package had interpolated 2.33% and 3.67%. 2010-2014 already match SB 119 (5%, 7%, 8.5%, 10%, 11.5%). From 2014 LBNL has the same schedule one year later, consistent with compliance years that start on 1 June. Its totals are 0 for 2008-2013 although its own carve-out rows are not. |
+| DE | **2007-2009 corrected** | SB 19, approved 24 July 2007, replaced Schedule I from the compliance year starting 1 June 2007 with 2% (2007), 3% (2008) and 4% (2009); version 0.1.0 had 1% and interpolated 2.33% and 3.67%. Power bought under the 2005 and 2006 SOS auctions kept the earlier schedule (1%, 1.5%, 2%), so the average requirement was somewhat lower; the law does not give that share. A first correction (issue 1) used the 2005 schedule for 2008-2009 by mistake. SB 19 also set 5.5% for 2010, which SB 119 replaced with 5%. 2010-2014 already match SB 119 (5%, 7%, 8.5%, 10%, 11.5%). From 2014 LBNL has the same schedule one year later, consistent with compliance years that start on 1 June. Its totals are 0 for 2008-2013 although its own carve-out rows are not. |
 | MD | **kept** | Md. Pub. Util. 7-703(b) gives Tier 1 as 20.7% (2019), 28% (2020), 30.8% (2021) and 30.1% (2022), as coded. LBNL's Tier 1 values equal the statute's from two years earlier throughout 2009-2024 (mean gap 0.03 points after the shift). We do not know whether that is an error or a choice. |
 | NY | **kept** | The New York DPS describes the goals as renewable energy used in the state: about 19% in 2004, 25% by 2013, 30% by 2015. LBNL's 31-39% applies to the roughly 73% of sales then covered; as a share of all sales the two differ by 0.3 to 4.5 points in 2006-2016. |
 
@@ -103,7 +103,7 @@ Sources read December 2026:
 
 - Md. Code, Public Utilities 7-703 (mgaleg.maryland.gov)
 - Delaware session laws: legis.delaware.gov/SessionLaws/Chapter?id=18323
-  (original Schedule I), id=17574 (SB 119) and id=36125 (2021 amendment)
+  (original Schedule I), id=17737 (SB 19 of 2007), id=17574 (SB 119) and id=36125 (2021 amendment)
 - Va. Code 56-585.5 (law.lis.virginia.gov)
 - dps.ny.gov/renewable-portfolio-standard
 
