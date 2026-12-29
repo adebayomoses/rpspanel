@@ -144,7 +144,7 @@ to empty the cache.
 ``` r
 
 rps_cache_dir()
-#> [1] "/tmp/Rtmp5BBpni/rpspanel-vignette"
+#> [1] "/tmp/RtmpbgkBcc/rpspanel-vignette"
 ```
 
 ## RPS measures without API keys
