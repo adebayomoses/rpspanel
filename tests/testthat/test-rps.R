@@ -6,6 +6,19 @@ test_that("bundled rules load and validate", {
   expect_output(print(r), "state")
 })
 
+test_that("bundled targets follow the statutes for DE, MD and VA", {
+  pct <- function(state, years) {
+    100 * rps_stringency(years, state, method = "nominal")$rps_nominal
+  }
+  # 26 Del. C. 354, Schedule I: SB 74 (2007-2009), then SB 119
+  expect_equal(pct("DE", 2007:2014), c(1, 1.5, 2, 5, 7, 8.5, 10, 11.5))
+  # Md. Pub. Util. 7-703(b), Tier 1
+  expect_equal(pct("MD", 2018:2022), c(15.8, 20.7, 28, 30.8, 30.1))
+  # Va. Code 56-585.5 as a share of total sales, not sales net of nuclear
+  expect_equal(pct("VA", c(2020, 2021, 2024, 2030)), c(0, 8.95, 15.27, 29.9),
+               tolerance = 0.01)
+})
+
 test_that("invalid codings are rejected", {
   r <- toy_rules()
   bad <- r$targets

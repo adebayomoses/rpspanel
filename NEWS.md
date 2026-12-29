@@ -1,5 +1,13 @@
 # rpspanel (development version)
 
+* Corrected RPS targets, which change results for two states:
+  - Virginia: the statutory percentages apply to sales net of nuclear
+    generation, so they are now converted to a share of the utilities' total
+    sales (2021: 14% to 8.95%; 2030: 41% to 29.9%).
+  - Delaware: 2008 and 2009 now use the original statutory schedule (1.5% and
+    2%) instead of interpolated values (2.33% and 3.67%).
+* Maryland and New York were checked against Berkeley Lab's June 2026 data and
+  kept; the `notes` column explains the differences.
 * Preparation for rOpenSci software peer review: added a contributing guide,
   a code of conduct, a `CITATION` file with the Zenodo DOI, and a pkgdown
   documentation website.
