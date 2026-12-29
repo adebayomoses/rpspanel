@@ -17,7 +17,7 @@ turns coded rules into comparable annual measures.
 
 rules <- rps_rules()
 rules
-#> <rps_rules>: 51 coded states (33 with an RPS), 273 legal targets
+#> <rps_rules>: 51 coded states (33 with an RPS), 280 legal targets
 #>  state enacted_year first_compliance_year target_type final_target
 #>     AZ         2006                  2006       share         0.15
 #>     CA         2002                  2003       share          0.6
@@ -47,7 +47,7 @@ rules
 #>     PA         2004                  2007       share         0.08
 #>     RI         2004                  2007       share         0.98
 #>     TX         1999                  2002 capacity_mw         5880
-#>     VA         2020                  2021       share            1
+#>     VA         2020                  2021       share       0.8293
 #>     VT         2015                  2017       share            1
 #>     WA         2006                  2012       share         0.15
 #>     WI         1999                  2006       share          0.1
@@ -81,7 +81,7 @@ rules
 #>               2021          0.976
 #>               2033          0.991
 #>               2015          0.757
-#>               2045          0.722
+#>               2050          0.722
 #>               2035          1.000
 #>               2020          0.874
 #>               2015          1.000
