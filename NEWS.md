@@ -4,8 +4,9 @@
   - Virginia: the statutory percentages apply to sales net of nuclear
     generation, so they are now converted to a share of the utilities' total
     sales (2021: 14% to 8.95%; 2030: 41% to 29.9%).
-  - Delaware: 2008 and 2009 now use the original statutory schedule (1.5% and
-    2%) instead of interpolated values (2.33% and 3.67%).
+  - Delaware: 2007 to 2009 now use the statutory schedule as amended in July
+    2007 (2%, 3% and 4%) instead of 1% and interpolated values (2.33% and
+    3.67%).
 * Maryland and New York were checked against Berkeley Lab's June 2026 data and
   kept; the `notes` column explains the differences.
 * Preparation for rOpenSci software peer review: added a contributing guide,
